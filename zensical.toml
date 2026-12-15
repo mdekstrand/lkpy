@@ -10,10 +10,11 @@ repo_url = "https://github.com/lenskit/lkpy"
 repo_name = "lenskit/lkpy"
 # edit_uri = "edit/main/docs/"
 
-nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
-]
+# nav = [
+#   { "Get started" = "index.md" },
+#   { "Markdown in 5min" = "markdown.md" },
+#   { "CLI Reference" = "cli.md" },
+# ]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
@@ -93,6 +94,7 @@ attr_list = {}
 def_list = {}
 footnotes = {}
 md_in_html = {}
+mkdocs-click = {}
 toc.permalink = true
 pymdownx.arithmatex.generic = true
 pymdownx.betterem = {}
@@ -118,7 +120,13 @@ pymdownx.tasklist.custom_checkbox = true
 pymdownx.tilde = {}
 
 [project.plugins.mkdocstrings]
+[project.plugins.mkdocstrings.handlers.python.options]
+group_by_category = true
+docstring_section_style = "list"
+# show_category_heading = true
+show_symbol_type_heading = true
+show_symbol_type_toc = true
+extensions = [
+  { griffe_pydantic = {schema = true} }
+]
 
-[project.plugins.mkdocs-autoapi]
-enabled = true
-autoapi_dir = "src"

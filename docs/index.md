@@ -12,6 +12,8 @@ For full documentation visit [zensical.org](https://zensical.org/docs/).
 * [`zensical serve`][serve] - Start local web server
 * [`zensical build`][build] - Build your site
 
+buggy!
+
   [new]: https://zensical.org/docs/usage/new/
   [serve]: https://zensical.org/docs/usage/preview/
   [build]: https://zensical.org/docs/usage/build/
