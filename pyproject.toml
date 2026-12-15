@@ -1,6 +1,7 @@
+# :tombi toml-version = "v1.0.0
 [project]
 name = "lenskit"
-description = "Toolkit for recommender systems research, teaching, and more."
+description = "Open-source tools for recommender systems research, teaching, and more."
 readme = "README.md"
 requires-python = ">= 3.12.5"
 license = "MIT"
@@ -164,7 +165,16 @@ python-source = "src"
 
 [tool.pyright]
 typeCheckingMode = "basic"
-exclude = ["docs/*", ".pixi", ".venv", ".nox", "target", "build", "dist", "output"]
+exclude = [
+  "docs/*",
+  ".pixi",
+  ".venv",
+  ".nox",
+  "target",
+  "build",
+  "dist",
+  "output",
+]
 reportMissingImports = true
 reportMissingTypeStubs = false
 
@@ -241,7 +251,11 @@ testing = ["pytest", "hypothesis"]
 conflicts = [[{ group = "cpu" }, { group = "gpu" }]]
 
 [tool.uv.sources]
-torch = [{ index = "pytorch-cpu", group = "cpu" }, { index = "pytorch-gpu", group = "gpu" }]
+torch = [
+  { index = "pytorch-cpu", group = "cpu" },
+  { index = "pytorch-gpu", group = "gpu" },
+]
+great-docs = { git = "https://github.com/posit-dev/great-docs.git" }
 
 # use the LensKit index to prefer CPU PyTorch
 [[tool.uv.index]]

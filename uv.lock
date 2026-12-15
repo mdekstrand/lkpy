@@ -1422,8 +1422,8 @@ wheels = [
 
 [[package]]
 name = "great-docs"
-version = "0.18.0"
-source = { registry = "https://pypi.org/simple" }
+version = "0.18.1.dev215+gcdddf453c"
+source = { git = "https://github.com/posit-dev/great-docs.git#cdddf453cb0adaf975c273fd599dd87765eb20dd" }
 dependencies = [
     { name = "click" },
     { name = "griffe" },
@@ -1438,10 +1438,6 @@ dependencies = [
     { name = "requests" },
     { name = "ruff" },
     { name = "watchfiles" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/01/fd/bad3b4bef1903694c1c5c2502900abdb9a7435a391ae350f5e98bcedd22e/great_docs-0.18.0.tar.gz", hash = "sha256:4a0fb851baf4fe2d8f2746f5d1d228c617b5fd6db3190d9de98e15c44cd15db6", size = 32793673, upload-time = "2026-12-07T08:30:17.6Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/ea/06fe9e1c8cec23b5ad9fe766af34b76cc247175094209f138d8579e552aa/great_docs-0.18.0-py3-none-any.whl", hash = "sha256:f8e4c5c578e8422fd569950453c9e324dd2d39fb369170990114768430246a32", size = 1638000, upload-time = "2026-12-07T08:30:15.713Z" },
 ]
 
 [[package]]
@@ -2476,7 +2472,7 @@ dev = [
     { name = "coverage", specifier = ">=5" },
     { name = "docopt-ng", specifier = ">=0.9.0" },
     { name = "esbonio", specifier = ">=2.0.0" },
-    { name = "great-docs", specifier = ">=0.18.0" },
+    { name = "great-docs", git = "https://github.com/posit-dev/great-docs.git" },
     { name = "hypothesis", specifier = "~=6.139" },
     { name = "ipython", specifier = ">=7" },
     { name = "lazy-loader", specifier = ">=0.4" },
@@ -2522,7 +2518,7 @@ dev = [
 ]
 doc = [
     { name = "docopt-ng", specifier = ">=0.9.0" },
-    { name = "great-docs", specifier = ">=0.18.0" },
+    { name = "great-docs", git = "https://github.com/posit-dev/great-docs.git" },
     { name = "lazy-loader", specifier = ">=0.4" },
     { name = "maturin", specifier = "~=1.10" },
     { name = "myst-nb", specifier = ">=0.13" },
