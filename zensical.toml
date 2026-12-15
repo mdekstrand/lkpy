@@ -44,7 +44,7 @@ features = [
   "navigation.path",
   # "navigation.prune",
   "navigation.sections",
-  # "navigation.tabs",
+  "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
@@ -56,7 +56,7 @@ features = [
 # logo = "assets/logo.png"
 
 # [project.theme.icon]
-# logo = "lucide/smile"
+# logo = "lenskit-icon.png"
 
 # [project.theme.font]
 # text = "Inter"
@@ -126,7 +126,8 @@ docstring_section_style = "list"
 # show_category_heading = true
 show_symbol_type_heading = true
 show_symbol_type_toc = true
-extensions = [
-  { griffe_pydantic = {schema = true} }
-]
+extensions = [{ griffe_pydantic = { schema = true } }]
 
+[project.plugins.api-autonav]
+modules = ["src/lenskit"]
+api_root_uri = "api"

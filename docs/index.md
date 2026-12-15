@@ -1,4 +1,5 @@
 ---
+title: Welcome
 icon: lucide/rocket
 ---
 

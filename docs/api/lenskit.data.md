@@ -1,3 +1,0 @@
-# lenskit.data
-
-::: lenskit.data
