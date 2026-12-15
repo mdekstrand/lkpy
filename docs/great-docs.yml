@@ -23,6 +23,9 @@ parser: google
 # `my_package.add` does.
 interlinks:
   sources:
+    python:
+      url: https://docs.python.org/3/
+      aliases: []
     numpy:
       url: https://numpy.org/doc/stable/
       aliases: [np]
@@ -137,10 +140,10 @@ site_url: https://lenskit.org
 # CLI Documentation
 # -----------------
 # Documents Python CLIs built with Click or Typer.
-# cli:
-#   enabled: false # Enable CLI documentation
-#   module: null # e.g. my_package.cli; auto-detected
-#   name: null # Click command / Typer app variable; auto-detected
+cli:
+  enabled: true
+  module: lenskit.cli
+  name: lenskit
 #   title: null # Optional index page + sidebar title
 #   desc: null # Optional intro paragraph atop the index page
 #   # sections: explicit grouping/ordering (omit = auto by code order). Commands not
@@ -194,20 +197,20 @@ site_url: https://lenskit.org
 #     image: https://github.com/yourusername.png  # Avatar (GitHub URL or local path)
 authors:
   - name: Michael Ekstrand
-    role: Author
+    role: Founder, Project Lead
     affiliation: Drexel University
     email: mdekstrand@drexel.edu
     github: mdekstrand
-    # orcid:
-    # homepage:
+    orcid: 0000-0003-2467-0108
+    homepage: https://md.ekstrandom.net
 
 # Funding
 # -------
 # Funding organization (copyright holder / funder).
-funding:
-  name: "National Science Foundation"
-  roles: ["funder"]
-  ror: https://ror.org/021nxhr62
+# funding:
+#   name: "National Science Foundation"
+#   roles: ["funder"]
+#   ror: https://ror.org/021nxhr62
 # funding: null
 
 # Quarto Settings
@@ -309,7 +312,10 @@ funding:
 # otherwise the navbar links directly to the first page in the section.
 # If you provide your own index.qmd in the directory it is always used.
 #
-# sections:
+sections:
+  - title: Research
+    dir: research
+    navbar_after: Reference
 #   - title: Examples            # Navbar link text
 #     dir: examples              # Source directory (relative to this configuration)
 #     index: true                # Generate card-based index page (default: false)
@@ -383,7 +389,9 @@ funding:
 # : null - (default) look for user_guide/ beside this configuration
 # : type(str) - a custom directory (relative to this configuration), e.g. guides
 # : type(list) - explicit section ordering and grouping:
-# user_guide:
+user_guide:
+  dir: guide/
+  output: guide
 #   - section: "Get Started"
 #     contents:
 #       - text: Welcome
@@ -407,7 +415,7 @@ funding:
 # : [] - (default) no bibliography
 # : type(str) - a single file, e.g. references.bib
 # : type(list) - several files:
-# bibliography:
+bibliography: lenskit.bib
 #   - references.bib
 #   - ../shared/software.bib
 # bibliography: []
@@ -453,9 +461,9 @@ funding:
 #       contents:
 #         - MyClass
 reference:
-  title: API Reference
+  title: Reference
   desc: >
-    LensKit Python API documentation.
+    LensKit Python API and CLI documentation.
   show_bases: true
   sections:
   - title: Core
