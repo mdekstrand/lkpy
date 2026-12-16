@@ -301,8 +301,8 @@ authors:
 # Changelog (repository releases)
 # ---------------------------
 # Auto-generate a Changelog page from GitHub or GitLab releases.
-# changelog:
-#   enabled: true # Enable/disable changelog (default: true)
+changelog:
+  enabled: false
 #   max_releases: 50 # Max releases to include (default: 50)
 
 # Custom Sections
