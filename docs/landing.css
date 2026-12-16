@@ -1,0 +1,48 @@
+/* News and landing page display customization. */
+@import url(https://esm.sh/emfed@1/toots.css);
+@import url(https://esm.sh/@fortawesome/fontawesome-free@7/css/fontawesome.min.css);
+@import url(https://esm.sh/@fortawesome/fontawesome-free@7/css/solid.min.css);
+
+.landing .column:has(#news) {
+    padding-left: 1.5em;
+}
+
+.toots {
+    font-family: unset;
+}
+.toots .toot {
+    display: grid;
+    grid: auto-flow / 2fr 3fr;
+}
+
+@media (max-width: 700px) {
+    .toots .toot + .toot + .toot {
+        display: none;
+    }
+}
+
+.toots .toot .permalink {
+    grid-row: 1;
+    grid-column: 2;
+    align-self: center;
+    justify-self: right;
+    text-align: right;
+}
+.toots .toot .user {
+    grid-row: 1;
+    grid-column: 1;
+    align-self: center;
+}
+.toots .toot .body {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    min-width: unset;
+}
+
+.toots .toot .display-name {
+    display: none;
+}
+.toots .toot .username {
+    color: var(--pst-color-text-base);
+    font-weight: 600;
+}

@@ -252,7 +252,12 @@ authors:
 #       tools:
 #         - icon: envelope
 #           href: mailto:team@example.org
-# quarto:
+quarto:
+  website:
+    page-footer:
+      center: >
+        © 2018–2026 Drexel University, Boise State University, and contributors.
+
 #   format:
 #     html:
 #       theme: flatly # Quarto theme
@@ -370,9 +375,10 @@ sections:
 # : [] - (default) no files
 # : type(list) - files or globs copied into the build for page execution, e.g. ["data/*.csv"].
 #   These files are omitted from the published site.
-# site_root:
+site_root:
 #   pages: null
-#   files: []
+  files:
+    - landing.css
 #   build_files: []
 
 # Homepage
@@ -524,9 +530,9 @@ show_release_badge: true
 # : true - force enable
 # : false - force disable
 # : type(map) - (default) set the fields explicitly, as below
-# hero:
-#   enabled: null # null = auto (on when a logo is set)
-#   logo: null # hero-specific logo; falls back to the navbar logo
+hero:
+  enabled: false
+  logo: false # hero-specific logo; falls back to the navbar logo
 #   logo_height: 200px # max-height CSS value
 #   name: null # defaults to display_name; false hides it
 #   tagline: null # false hides it
