@@ -144,6 +144,7 @@ cli:
   enabled: true
   module: lenskit.cli
   name: lenskit
+  output: cli
 #   title: null # Optional index page + sidebar title
 #   desc: null # Optional intro paragraph atop the index page
 #   # sections: explicit grouping/ordering (omit = auto by code order). Commands not
@@ -381,7 +382,7 @@ sections:
 # homepage: index
 
 # Show the generated metadata margin on the homepage.
-# show_homepage_metadata: true
+# show_homepage_metadata: false
 
 # User Guide
 # ----------
@@ -462,6 +463,7 @@ bibliography: lenskit.bib
 #         - MyClass
 reference:
   title: Reference
+  output: api
   desc: >
     LensKit Python API and CLI documentation.
   show_bases: true
@@ -600,7 +602,7 @@ show_release_badge: true
 # Navbar gradient preset.
 # : null - (default) no gradient
 # : type(str) - a preset name, e.g. sky, peach, lilac
-# navbar_style: null
+navbar_style: prism
 
 # Navbar solid background color. Text color is chosen automatically for
 # contrast (APCA). Overridden when navbar_style is set.
