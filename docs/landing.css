@@ -1,7 +1,8 @@
 /* News and landing page display customization. */
-@import url(https://esm.sh/emfed@1/toots.css);
-@import url(https://esm.sh/@fortawesome/fontawesome-free@7/css/fontawesome.min.css);
-@import url(https://esm.sh/@fortawesome/fontawesome-free@7/css/solid.min.css);
+@import url(https://unpkg.com/emfed@1/toots.css);
+@import url(https://unpkg.com/@fortawesome/fontawesome-free@7/css/fontawesome.min.css);
+@import url(https://unpkg.com/@fortawesome/fontawesome-free@7/css/solid.min.css);
+@import url(https://unpkg.com/@fortawesome/fontawesome-free@7/css/brands.css);
 
 .landing .column:has(#news) {
     padding-left: 1.5em;

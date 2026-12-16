@@ -52,7 +52,7 @@ Started](./guide/GettingStarted.ipynb).
     data-exclude-reblogs="true">
     Follow us on Mastodon
 </a>
-<script type="module" src="https://esm.sh/emfed@1"></script>
+<script type="module" src="https://unpkg.com/emfed@1"></script>
 :::
 
 :::
